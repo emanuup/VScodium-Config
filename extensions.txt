@@ -1,0 +1,8 @@
+github.vscode-pull-request-github
+leonardssh.vscord
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
+pkief.material-icon-theme
+usernamehw.errorlens
+zhuangtongfa.material-theme
