@@ -1,16 +1,36 @@
 {
-    "workbench.iconTheme": "material-icon-theme",
+    // --- Apariencia e Iconos ---
     "workbench.colorTheme": "One Dark Pro",
     "oneDarkPro.vivid": false,
-    "editor.wordWrap": "on",
+    "workbench.iconTheme": "material-icon-theme",
     "material-icon-theme.activeIconPack": "angular",
     "material-icon-theme.folders.theme": "specific",
-    "editor.fontFamily": "'Fira Code', 'JetBrains Mono', monospace",
-    "editor.fontSize": 14,
-    "editor.lineHeight": 1.6,
-    "editor.fontLigatures": true,
-    "editor.fontWeight": "500",
+
+      // — Fuente y Editor —
+  "editor.fontFamily": "'DotMatrix Code', 'Fira Code', 'JetBrains Mono', monospace",
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.3,
+  "editor.fontLigatures": true,
+  "editor.fontWeight": "400",
+  "editor.wordWrap": "on",
+  "editor.linkedEditing": true,
+  "terminal.integrated.fontFamily": "DotMatrix Mono",
+
+    // --- Formateo y JavaScript (Biome) ---
+    "editor.formatOnSave": true,
+    "editor.defaultFormatter": "biomejs.biome",
+    "editor.codeActionsOnSave": {
+        "source.fixAll.biome": "explicit",
+        "source.organizeImports.biome": "explicit"
+    },
+    "js/ts.updateImportsOnFileMove.enabled": "always",
+    // --- Explorador y Seguridad ---
+    "explorer.compactFolders": false,
+    "security.workspace.trust.untrustedFiles": "open",
+
+    // --- Discord RPC (VSCord) ---
     "vscord.app.name": "VSCodium",
+    "vscord.status.details.text.notInFile": "programming",
     "vscord.status.image.large.debugging.key": "https://raw.githubusercontent.com/emanuup/VScodium-Config/40eadc8750b8b2481759bb6a8e0ca7fa7dd41a0c/vscodium-icon.png",
     "vscord.status.image.large.editing.key": "https://raw.githubusercontent.com/emanuup/VScodium-Config/40eadc8750b8b2481759bb6a8e0ca7fa7dd41a0c/vscodium-icon.png",
     "vscord.status.image.large.idle.key": "https://raw.githubusercontent.com/emanuup/VScodium-Config/40eadc8750b8b2481759bb6a8e0ca7fa7dd41a0c/vscodium-icon.png",
@@ -21,6 +41,18 @@
     "vscord.status.image.small.idle.key": "",
     "vscord.status.image.small.notInFile.key": "",
     "vscord.status.image.small.viewing.key": "",
-    "vscord.status.details.text.notInFile": "programming",
-    "explorer.compactFolders": false
+
+    // --- Dominios de Confianza (JSON Schema) ---
+    "json.schemaDownload.trustedDomains": {
+        "https://schemastore.azurewebsites.net/": true,
+        "https://raw.githubusercontent.com/microsoft/vscode/": true,
+        "https://raw.githubusercontent.com/devcontainers/spec/": true,
+        "https://www.schemastore.org/": true,
+        "https://json.schemastore.org/": true,
+        "https://json-schema.org/": true,
+        "https://developer.microsoft.com/json-schemas/": true,
+        "https://biomejs.dev": true
+    },
+    "terminal.integrated.suggest.insertTrailingSpace": true,
+    "workbench.sideBar.location": "right"
 }
